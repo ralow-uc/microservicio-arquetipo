@@ -26,7 +26,7 @@ jobs:
         run: |
           "$GITHUB_WORKSPACE/mvnw" -B archetype:generate -DarchetypeCatalog=local \
             -DarchetypeGroupId=com.foro -DarchetypeArtifactId=microservicio-arquetipo \
-            -DarchetypeVersion=1.0.0 -DgroupId=com.foro -DartifactId=servicio-prueba \
+            -DarchetypeVersion=1.1.0 -DgroupId=com.foro -DartifactId=servicio-prueba \
             -Dpackage=com.foro.prueba -Dversion=1.0.0 -DnombreClase=ServicioPrueba \
             -Dentidad=Etiqueta -Drecurso=etiquetas -Dtabla=ETIQUETA -Dpuerto=8090 \
             -DinteractiveMode=false
