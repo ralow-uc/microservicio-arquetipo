@@ -17,7 +17,7 @@
 
     <groupId>com.foro</groupId>
     <artifactId>microservicio-arquetipo</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <packaging>maven-archetype</packaging>
 
     <name>microservicio-arquetipo</name>

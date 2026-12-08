@@ -4,7 +4,7 @@
 
 ${descripcion}.
 
-Generado con el arquetipo **`com.foro:microservicio-arquetipo:1.0.0`**.
+Generado con el arquetipo **`com.foro:microservicio-arquetipo:1.1.0`**.
 
 | | |
 |---|---|

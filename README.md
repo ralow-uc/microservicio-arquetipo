@@ -9,7 +9,7 @@ convenciones que `foro-usuarios` y `foro-temas`.
 
 | | |
 |---|---|
-| Coordenadas | `com.foro:microservicio-arquetipo:1.0.0` |
+| Coordenadas | `com.foro:microservicio-arquetipo:1.1.0` |
 | Java / Spring Boot | 21 LTS / 3.5.16 |
 | Maven | 3.9.16 (wrapper incluido) |
 | Plugin de arquetipos | `maven-archetype-plugin` 3.4.0 |
@@ -49,7 +49,7 @@ microservicios de la Semana 2 y se usó para generar el tercero,
 ./mvnw clean install
 ```
 
-Queda en `~/.m2/repository/com/foro/microservicio-arquetipo/1.0.0/` y disponible
+Queda en `~/.m2/repository/com/foro/microservicio-arquetipo/1.1.0/` y disponible
 para cualquier proyecto del equipo.
 
 ## 3. Generar un microservicio
@@ -59,7 +59,7 @@ mvn archetype:generate \
   -DarchetypeCatalog=local \
   -DarchetypeGroupId=com.foro \
   -DarchetypeArtifactId=microservicio-arquetipo \
-  -DarchetypeVersion=1.0.0 \
+  -DarchetypeVersion=1.1.0 \
   -DgroupId=com.foro \
   -DartifactId=foro-moderacion \
   -Dpackage=com.foro.moderacion \
@@ -131,3 +131,4 @@ que rompa a los proyectos generados sube la versión mayor.
 | Versión | Cambios |
 |---|---|
 | `v1.0.0` | Primera versión, extraída de `foro-usuarios` y `foro-temas` (S2). Usada para generar `foro-moderacion`. |
+| `v1.1.0` | Cobertura con JaCoCo y propiedades para analizar en SonarQube local (`mvn verify sonar:sonar`); justificación de la regla S4502 (CSRF en API sin estado) y aserción en la prueba de contexto (S8). |

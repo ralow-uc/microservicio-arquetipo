@@ -42,7 +42,13 @@ public class ConfiguracionDeSeguridad {
                 .map(String::trim).filter(o -> !o.isEmpty()).toList();
     }
 
+    /*
+     * CSRF se desactiva a proposito (regla java:S4502 revisada): es una API REST
+     * sin estado; la identidad viaja en el encabezado Authorization (JWT) y no
+     * hay cookies de sesion que un sitio ajeno pueda reutilizar.
+     */
     @Bean
+    @SuppressWarnings("java:S4502")
     public SecurityFilterChain cadenaDeFiltros(HttpSecurity http) throws Exception {
         http
                 .csrf(csrf -> csrf.disable())
